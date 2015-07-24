@@ -2,13 +2,13 @@
 
 Sofa allows you to display multiple rows per each category (header), much like the YouTube TV app does.
 
-Wiki: 
+Wiki: [Multiple rows per header (category)](https://github.com/dextorer/Sofa/wiki/Multiple-rows-per-header-(category))
 
 # Custom fragments and manual focus handling
 
 With Sofa, there is no need to stick to the widgets offered by Leanback, you can go all the way in bringing your own Fragment to the party. In addition, when it comes to focus handling, Sofa guarantees interoperability between the stock UI elements (e.g., the search orb and the headers sidebar) and your custom content.
 
-Wiki: 
+Wiki: [Displaying custom fragments](https://github.com/dextorer/Sofa/wiki/Displaying-custom-Fragments)
 
 # Access to (some) hidden methods
 
