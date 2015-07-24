@@ -47,3 +47,13 @@ This is basically it. If you want to add more `RowsFragment`s, just repeat all t
 Moving between different `RowsFragment`s can be done only if the headers on the left are visible: so **please do not disable them**.
 
 Also, if you choose to display the title and the search orb on BrowseFragment, you will be glad to notice that **the 'title bar' correctly animates in and out**, depending on which row is selected (if headers are hidden) or which header is selected (if headers are visible).
+
+# Handling selections and clicks
+
+Typically, BrowseFragment offers you the `setOnItemClickedListener()` method, but for obvious reasons, this is no longer suitable if you have multiple `RowsFragment` instances.
+
+There are two possibilities when it comes to handle the selection event and the click event:
+* Set an appropriate listener on the `ViewHolder`
+* Set an appropriate listener on `RowsFragment`
+
+I would recommend the second approach, since it guarantees that those events are properly handled by Leanback. It is also a more robust choice.
