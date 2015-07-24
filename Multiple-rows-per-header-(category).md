@@ -50,7 +50,7 @@ Also, if you choose to display the title and the search orb on BrowseFragment, y
 
 # Handling selections and clicks
 
-Typically, BrowseFragment offers you the `setOnItemClickedListener()` method, but for obvious reasons, this is no longer suitable if you have multiple `RowsFragment` instances.
+Typically, BrowseFragment offers you the `setOnItemViewSelectedListener()` and `setOnItemViewClickedListener()` methods, but for obvious reasons, these are no longer suitable if you have multiple `RowsFragment` instances.
 
 There are two possibilities when it comes to handle the selection event and the click event:
 * Set an appropriate listener on the `ViewHolder`
