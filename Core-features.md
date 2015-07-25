@@ -10,7 +10,7 @@ With Sofa, there is no need to stick to the widgets offered by Leanback, you can
 
 Wiki: [Displaying custom fragments](https://github.com/dextorer/Sofa/wiki/Displaying-custom-Fragments)
 
-# Backwards compatible to the standard implementation
+# Backwards compatibility to the standard implementation
 
 The `BrowseFragment` implementation offered by Sofa can still be used as the "standard" version of Leanback, that is to say, each row corresponds to a header.
 
