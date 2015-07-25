@@ -20,7 +20,7 @@ Create a new instance of `RowsFragment` (double check that you're using `com.sgo
 
 **3. Create an `ArrayObjectAdapter` with a `ListRowPresenter` and fill it as you normally do**
 
-Nothing special here, this is something you've done plenty of times. You can add `HeaderItem`s, customize and all that stuff.
+Nothing special here, this is something you've done plenty of times. You can add `HeaderItem`s, customize the UI, the behavior and all that stuff.
 
 **4. Set the adapter to `RowsFragment`**
 
@@ -28,7 +28,7 @@ Again, nothing special here.
 
 **5. Create another `ArrayObjectAdapter` (no need for a `Presenter`)**
 
-This is something new. Basically, we are going to 'wrap' the `RowsFragment` instance into an `ArrayObjectAdapter` container. This is just a container, plain and simple, so there is no need to plug a Presenter for it (even if you do, it is going to be ignored; but why would you do that?).
+This is something new. Basically, we are going to 'wrap' the `RowsFragment` instance into an `ArrayObjectAdapter` container. This is just a container, plain and simple, so there is no need to plug a `Presenter` for it (even if you do, it is going to be ignored; but why would you do that?).
 
 **5. Add a new `ListRow` that contains the `RowsFragment` instance and the corresponding `HeaderItem`**
 
