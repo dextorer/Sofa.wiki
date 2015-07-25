@@ -2,21 +2,21 @@
 
 This is certainly one of the most common requests that pop up when developers get their hands dirty with Leanback.
 
-I believe the limitation has been posed intentionally to prevent the UI (and, in turn, the UX) from getting complicated. But there are certain situations that just require a more structured organization for the content, otherwise the result will be even messier. _YouTube's TV is possibly the most resounding example, right there in plain sight_.
+I believe the limitation has been posed intentionally to prevent the UI (and, in turn, the UX) from getting complicated. I agree in a general sense, but there are certain situations that just require a more structured organization for the content, otherwise the result is going to be even messier. _YouTube's TV app is possibly the most resounding example, right there in plain sight_.
 
-**Sofa overcomes this limitation** by "relaxing" the strict object hierarchical requirements of BrowseFragment, allowing you to display several RowsFragment instances, each one with its own set of rows.
+**Sofa overcomes this limitation** by "relaxing" the strict hierarchical requirements of `BrowseFragment`, allowing you to display several `RowsFragment` instances, each one with its own set of rows.
 
 # Structure
 
-What follows is a step-by-step tutorial on how adding multiple RowsFragment instances works on Sofa.
+What follows is a step-by-step tutorial on how adding multiple `RowsFragment` instances works on Sofa.
 
 **1. Start with your `BrowseFragment`**
 
-You can either create a new instance (i.e., `new BrowseFragment`) or make your `Fragment` extend from `BrowseFragment`. Just make sure you're using the `com.sgottard.BrowseFragment` class, and not Leanback's! 
+You can either create a new instance (i.e., `new BrowseFragment()`) or make your `Fragment` extend from `BrowseFragment`. Just make sure you're using the `com.sgottard.sofa.BrowseFragment` class, and not Leanback's! 
 
 **2. Create a `RowsFragment`**
 
-Create a new instance of `RowsFragment` (double check that you're using `com.sgottard.RowsFragment`).
+Create a new instance of `RowsFragment` (double check that you're using `com.sgottard.sofa.RowsFragment`).
 
 **3. Create an `ArrayObjectAdapter` with a `ListRowPresenter` and fill it as you normally do**
 
