@@ -18,23 +18,23 @@ You can either create a new instance (i.e., `new BrowseFragment`) or make your `
 
 Create a new instance of `RowsFragment` (double check that you're using `com.sgottard.RowsFragment`).
 
-**3. Create an ArrayObjectAdapter with a ListRowPresenter and fill it as you normally do**
+**3. Create an `ArrayObjectAdapter` with a `ListRowPresenter` and fill it as you normally do**
 
 Nothing special here, this is something you've done plenty of times. You can add `HeaderItem`s, customize and all that stuff.
 
-**4. Set the adapter to RowsFragment**
+**4. Set the adapter to `RowsFragment`**
 
 Again, nothing special here.
 
-**5. Create another ArrayObjectAdapter (no need for a Presenter)**
+**5. Create another `ArrayObjectAdapter` (no need for a `Presenter`)**
 
 This is something new. Basically, we are going to 'wrap' the `RowsFragment` instance into an `ArrayObjectAdapter` container. This is just a container, plain and simple, so there is no need to plug a Presenter for it (even if you do, it is going to be ignored; but why would you do that?).
 
-**5. Add a new ListRow that contains the RowsFragment instance and the corresponding HeaderItem**
+**5. Add a new `ListRow` that contains the `RowsFragment` instance and the corresponding `HeaderItem`**
 
 In order to wrap the `RowsFragment` instance, we need to put it inside a `ListRow` object. Here you can also specify the corresponding `HeaderItem`. Providing an `HeaderItem` is almost mandatory, since it's the only way for the user to move across different `RowsFragment`s.
 
-**6. Set the adapter to BrowseFragment**
+**6. Set the adapter to `BrowseFragment`**
 
 Finally, set the `ArrayObjectAdapter` as the adapter for `BrowseFragment`.
 
